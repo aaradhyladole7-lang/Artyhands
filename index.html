@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artyhands: handmade art from independent makers</title>
+<meta name="description" content="Handmade paintings, jewellery and home décor from independent Indian artists. Order directly on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f9f7ff;--ink:#1c1233;--lilac:#b9a4ff;--peach:#ffb78f;--mint:#a9f0d4;--pink:#ff6fae;--mute:#5d5478}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.65 'DM Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink);overflow-x:hidden}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.025em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;padding:12px 22px;border:2px solid var(--ink);border-radius:99px;font:700 16px 'DM Sans',sans-serif;text-decoration:none;color:var(--ink);background:none;cursor:pointer}
+.btn.fill{background:var(--ink);color:#fff}
+.btn.sm{padding:8px 14px;font-size:14px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;max-width:1100px;margin:0 auto}
+nav .logo{font-size:24px;text-decoration:none}
+nav div{display:flex;gap:22px;align-items:center}
+nav a:not(.btn){text-decoration:none;color:var(--mute)}
+@media(max-width:600px){nav a:not(.btn){display:none}}
+.hero{max-width:1060px;width:calc(100% - 40px);margin:8px auto 0;padding:clamp(28px,6vw,64px);border-radius:36px;background:radial-gradient(circle at 10% 15%,var(--lilac) 0,transparent 55%),radial-gradient(circle at 90% 18%,var(--peach) 0,transparent 50%),radial-gradient(circle at 60% 105%,var(--mint) 0,transparent 55%),#efeaff}
+.hi{display:inline-block;background:#fff;border-radius:99px;padding:6px 16px;font-weight:500;font-size:15px;transform:rotate(-2deg);margin-bottom:16px}
+.hero h1{font-size:clamp(54px,16vw,150px);margin-bottom:14px}
+.lead{max-width:32em;font-size:20px;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:68px 0}
+h2{font-size:clamp(32px,6vw,50px);margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:26px;max-width:36em}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.chip{padding:8px 18px;border:2px solid var(--ink);border-radius:99px;background:none;color:var(--ink);font:500 15px 'DM Sans',sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:34px 26px}
+.card{animation:pop .35s ease both}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 18px 18px;display:grid;place-items:center;font-size:88px;overflow:hidden;margin-bottom:14px}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.heart{position:absolute;bottom:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:22px;cursor:pointer}
+.heart[aria-pressed=true]{background:var(--pink);color:#fff;transform:scale(1.12)}
+.card h3{font-size:21px}
+.by{color:var(--mute);font-size:15px;margin:2px 0 10px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.how{background:var(--lilac)}
+.how .sub{color:var(--ink)}
+.how ol{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;margin-top:28px}
+.how li{counter-increment:s}
+.how li::before{content:counter(s);display:block;font:800 64px/1 'Bricolage Grotesque',sans-serif;color:#fff}
+.how b{display:block;font-size:20px}
+form{display:grid;gap:16px;max-width:520px}
+label{display:grid;gap:6px;font-weight:500}
+input,textarea{font:inherit;padding:12px 14px;border:2px solid var(--ink);border-radius:14px;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+#msg{min-height:1.6em;color:#157a55;font-weight:500}
+footer{padding:36px 20px 50px;text-align:center;color:var(--mute)}
+footer a{margin:0 10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#top" id="logo">Artyhands</a>
+  <div><a href="#shop">Shop</a><a href="#how">How it works</a><a class="btn sm" href="#sell">Sell your art</a></div>
+</nav>
+
+<header class="hero" id="top">
+  <p class="hi">Handmade by independent artists ✦</p>
+  <h1>Artyhands</h1>
+  <p class="lead">Paintings, jewellery and home décor, made by hand and sold straight from the artist. No middlemen, no factory copies.</p>
+  <div class="cta"><a class="btn fill" href="#shop">Browse the art</a><a class="btn" href="#sell">Sell your art</a></div>
+</header>
+
+<section id="shop"><div class="wrap">
+  <h2>Fresh from the artists</h2>
+  <p class="sub">Every piece is one of a kind or made in small batches. Tap the heart to save your favourites.</p>
+  <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+  <div id="grid"></div>
+</div></section>
+
+<section id="how" class="how"><div class="wrap">
+  <h2>How ordering works</h2>
+  <p class="sub">No account, no checkout maze. You talk to a real person.</p>
+  <ol>
+    <li><b>Pick a piece.</b> Tap “Order on WhatsApp” on anything you like.</li>
+    <li><b>Chat with us.</b> We confirm it’s available and share payment and delivery details.</li>
+    <li><b>Get it delivered.</b> The artist packs it by hand and ships it to you.</li>
+  </ol>
+</div></section>
+
+<section id="sell"><div class="wrap">
+  <h2>Make art? Sell it here.</h2>
+  <p class="sub">Tell us what you make. We help with photos, your story and reaching buyers.</p>
+  <form id="sellForm">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>What do you make?<input name="craft" required placeholder="Paintings, jewellery, pottery…"></label>
+    <label>WhatsApp number or email<input name="contact" required></label>
+    <label>Anything else we should know?<textarea name="note"></textarea></label>
+    <button class="btn fill" type="submit">Send my details</button>
+    <p id="msg" role="status"></p>
+  </form>
+</div></section>
+
+<footer>
+  <p><a id="ig" href="#">Instagram</a><a id="em" href="#">Email us</a></p>
+  <p style="margin-top:10px">© <span id="yr"></span> <span id="bn"></span>. Made with care.</p>
+</footer>
+
+<script>
+/* ===== EDIT THIS BLOCK ===== */
+const CONFIG={
+  brand:"Artyhands",
+  whatsapp:"919272561381",     // country code + number, no + or spaces
+  email:"aaradhyladole7@gmail.com",
+  instagram:"",              // add your Instagram username here
+  formspree:""                 // optional: paste your Formspree form URL to receive forms by email
+};
+/* SAMPLE ITEMS: replace with your artists' real work. Add a photo with img:"photos/name.jpg" */
+const PRODUCTS=[
+  {name:"Peacock in Madhubani",artist:"Meera",city:"Nagpur",price:1200,cat:"Paintings",e:"🦚",bg:"#b9a4ff"},
+  {name:"Terracotta jhumkas",artist:"Sana",city:"Akola",price:450,cat:"Jewellery",e:"🪔",bg:"#ffb78f"},
+  {name:"Macramé wall hanging",artist:"Riya",city:"Pune",price:900,cat:"Home décor",e:"🌿",bg:"#a9f0d4"},
+  {name:"Block-printed tote",artist:"Imran",city:"Jaipur",price:350,cat:"Textiles",e:"👜",bg:"#b8d4ff"},
+  {name:"Warli coaster set",artist:"Pooja",city:"Thane",price:300,cat:"Gifts",e:"🎁",bg:"#ffd1e6"},
+  {name:"Hand-painted diya set",artist:"Karan",city:"Nagpur",price:250,cat:"Home décor",e:"✨",bg:"#ffe58f"}
+];
+/* ===== END EDIT ===== */
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let wish=new Set(),cat="All";
+try{wish=new Set(JSON.parse(localStorage.getItem("hk_wish")||"[]"))}catch(e){}
+const save=()=>{try{localStorage.setItem("hk_wish",JSON.stringify([...wish]))}catch(e){}};
+const order=p=>"https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("Hi "+CONFIG.brand+"! I’d like to order “"+p.name+"” (₹"+p.price+"). Is it available?");
+
+function chips(){
+  const cats=["All",...new Set(PRODUCTS.map(p=>p.cat))];
+  $("#chips").innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+}
+function draw(){
+  const list=PRODUCTS.filter(p=>cat==="All"||p.cat===cat);
+  $("#grid").innerHTML=list.length?list.map(p=>{
+    const i=PRODUCTS.indexOf(p),on=wish.has(i);
+    const art=p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`:`<span aria-hidden="true">${p.e||"🎨"}</span>`;
+    return `<article class="card"><div class="arch" style="background:${esc(p.bg||"#b8d4ff")}">${art}<button class="heart" data-i="${i}" aria-pressed="${on}" aria-label="Save ${esc(p.name)}">${on?"♥":"♡"}</button></div><h3>${esc(p.name)}</h3><p class="by">By ${esc(p.artist)} from ${esc(p.city)}</p><div class="row"><strong>₹${p.price}</strong><a class="btn sm" href="${order(p)}" target="_blank" rel="noopener">Order on WhatsApp</a></div></article>`;
+  }).join(""):"<p>Nothing here yet. New pieces are on the way.</p>";
+}
+$("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.c;chips();draw()});
+$("#grid").addEventListener("click",e=>{
+  const h=e.target.closest(".heart");if(!h)return;
+  const i=+h.dataset.i,on=!wish.has(i);
+  on?wish.add(i):wish.delete(i);save();
+  h.setAttribute("aria-pressed",on);h.textContent=on?"♥":"♡";
+});
+$("#sellForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const f=e.target,d=Object.fromEntries(new FormData(f)),s=$("#msg");
+  if(CONFIG.formspree){
+    try{
+      const r=await fetch(CONFIG.formspree,{method:"POST",headers:{Accept:"application/json"},body:new FormData(f)});
+      if(!r.ok)throw 0;f.reset();s.textContent="Thank you! We’ll message you soon.";
+    }catch(x){s.textContent="Could not send. Please email us at "+CONFIG.email+".";}
+  }else{
+    location.href="mailto:"+CONFIG.email+"?subject="+encodeURIComponent("Seller request from "+d.name)+"&body="+encodeURIComponent("Craft: "+d.craft+"\nContact: "+d.contact+"\n\n"+d.note);
+    s.textContent="Your email app should open. Send the email to finish.";
+  }
+});
+$("#logo").textContent=CONFIG.brand;$("#bn").textContent=CONFIG.brand;$("#yr").textContent=new Date().getFullYear();
+CONFIG.instagram?$("#ig").href="https://instagram.com/"+CONFIG.instagram:$("#ig").remove();$("#em").href="mailto:"+CONFIG.email;
+chips();draw();
+</script>
+</body>
+</html>
